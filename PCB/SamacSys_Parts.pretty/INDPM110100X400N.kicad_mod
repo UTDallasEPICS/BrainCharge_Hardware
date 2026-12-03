@@ -1,0 +1,193 @@
+(footprint "INDPM110100X400N"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SRP1038A")
+	(tags "Inductor")
+	(property "Reference" "REF**"
+		(at 0 7 0)
+		(layer "F.SilkS")
+		(uuid "8f793755-72e5-4deb-8694-fbbcda1eadb2")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "4.7u"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "a93a3e6d-1f01-42f9-886c-2778922dbc20")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/SRP1038A.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "88c9b226-e70f-4d55-9969-ac30ecc32f26")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Inductor, small symbol"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "df32ccad-297b-4895-bcb8-2b1428440570")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+	(sheetname "/")
+	(sheetfile "braincharge pcb.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.5 5)
+		(end 5.5 5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8e53a132-4977-4bda-9448-7472416d238f")
+	)
+	(fp_line
+		(start 5.5 -5)
+		(end -5.5 -5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5984061c-3aaf-4afa-b84e-174b2a412ee3")
+	)
+	(fp_line
+		(start -6.5 -5.4)
+		(end 6.5 -5.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8f2cbb05-5bac-432e-acf9-24218e5797cc")
+	)
+	(fp_line
+		(start -6.5 5.4)
+		(end -6.5 -5.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f69ec5bb-b9da-4c55-936b-3195cc1a13f2")
+	)
+	(fp_line
+		(start 6.5 -5.4)
+		(end 6.5 5.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "66f94f4b-caba-4dda-8ee0-dd8fc4b6f7d1")
+	)
+	(fp_line
+		(start 6.5 5.4)
+		(end -6.5 5.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f8557948-1764-4e04-9535-21336f2de1b8")
+	)
+	(fp_line
+		(start -5.5 -5)
+		(end 5.5 -5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bf2e628c-5e57-48d8-8b1c-bfaa3d39b143")
+	)
+	(fp_line
+		(start -5.5 5)
+		(end -5.5 -5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a39b0d8e-321e-4cdc-80dd-cbb03d473589")
+	)
+	(fp_line
+		(start 5.5 -5)
+		(end 5.5 5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "034df969-a214-4bd3-bd15-ed0b70bb44bc")
+	)
+	(fp_line
+		(start 5.5 5)
+		(end -5.5 5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bfbab684-8cb8-4c79-a72d-a120636b12ef")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "8fa729e7-9b64-484a-aff6-7a565f510eb5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -4.25 0 90)
+		(size 3.2 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5ed23654-2fcc-4ef4-ad6d-157540c8322b")
+	)
+	(pad "2" smd rect
+		(at 4.25 0 90)
+		(size 3.2 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b02dc2e4-4ba8-4c27-abe9-3482876d43a8")
+	)
+	(embedded_fonts no)
+	(model "C:\\Users\\Admin\\Documents\\braincharge pcb\\custom\\SamacSys_Parts.3dshapes\\SRP1038A-4R7M.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

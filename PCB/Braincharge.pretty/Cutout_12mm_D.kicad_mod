@@ -1,0 +1,50 @@
+(footprint "Cutout_12mm_D"
+	(version 20260306)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "Cable opening: 12 mm circle cut flat 2.5 mm below its centre (12 x 8.5 mm), origin at the circle centre")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "adf66529-bdba-47cd-bbc2-3537fca138c8")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(property "Value" "Cutout_12mm_D"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c08d210f-0ab9-40cd-93df-87f6f291109f")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+	(fp_arc
+		(start -5.454356 2.5)
+		(mid 0 -6)
+		(end 5.454356 2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "c44dc8c2-cb79-497f-8b97-44c0212ca9e1")
+	)
+	(fp_line
+		(start 5.454356 2.5)
+		(end -5.454356 2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "465087b1-cbcd-4328-958f-971374066434")
+	)
+)
